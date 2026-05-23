@@ -16,6 +16,7 @@ namespace PublishSubscribeDemo.Subscribers
         /// <param name="message">message received from the publisher</param>
         public Task Receive(string message)
         {
+            ///write to console
             Console.WriteLine(message);
             return Task.CompletedTask;
         }

@@ -16,6 +16,7 @@ namespace PublishSubscribeDemo.Subscribers
         /// <param name="message">message received from the publisher</param>
         public async Task Receive(string message)
         {
+            ///write to file
             await File.AppendAllTextAsync("output.txt", message);
         }
     }

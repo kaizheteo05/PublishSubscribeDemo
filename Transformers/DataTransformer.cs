@@ -14,6 +14,7 @@ namespace PublishSubscribeDemo.Transformers
         /// <returns>input string in upper</returns>
         public string TransformText(string input)
         {
+            ///convert the input to upper
             string result = input.ToUpper();
 
             return result;

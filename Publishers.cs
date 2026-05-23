@@ -16,6 +16,11 @@ namespace PublishSubscribeDemo
             _transformer = transformer;
         }
 
+        /// <summary>
+        /// Publish the message to the topic
+        /// </summary>
+        /// <param name="topic">topic to publish</param>
+        /// <param name="userInput">message to publish</param>
         public async Task PublishAsync(string topic, string userInput)
         {
             string transformedText = _transformer.TransformText(userInput);
